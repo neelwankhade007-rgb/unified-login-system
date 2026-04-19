@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Secure login portal — enter your credentials to access the dashboard." />
+  <title>Login — Unified Login System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="card" id="login-card">
+    <!-- Brand header -->
+    <div class="brand">
+      <div class="brand-icon">🔐</div>
+      <h1>Welcome Back</h1>
+      <p>Sign in to continue to your dashboard</p>
+    </div>
+
+    <!-- Error message (hidden by default) -->
+    <div class="error-message" id="error-message">
+      <span>⚠️</span>
+      <span>Invalid username or password</span>
+    </div>
+
+    <!-- Login form -->
+    <form id="login-form" autocomplete="off">
+      <div class="form-group">
+        <label for="username">Username or Email</label>
+        <input type="text" id="username" placeholder="e.g. admin" required autofocus />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required />
+      </div>
+
+      <button type="submit" class="btn" id="login-btn">
+        Sign In →
+      </button>
+    </form>
+
+    <!-- Divider -->
+    <div style="text-align:center; margin: 1rem 0; color: #94a1b2; font-size: 0.8rem;">
+      OR
+    </div>
+
+    <!-- Google Login Button -->
+    <button onclick="googleLogin()" class="btn" style="background: #fff; color: #000;">
+      <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google"
+        style="width:18px; height:18px; margin-right:8px;">
+      Continue with Google
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
